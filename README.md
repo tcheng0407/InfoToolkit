@@ -260,7 +260,7 @@
 - [GitHub万人以上关注用户榜单](https://github.com/search?utf8=%E2%9C%93&q=followers%3A%3E%3D10000&type=Users)：发现优质程序员。
 - [清科研究中心历年榜单](https://www.pedata.cn/topranking/index.html)：投资界榜单，略有参考价值。
 - 以下几个网站，来自丁爸的微信公众号文章[【技巧】跨越多个平台跟踪社交媒体用户](https://mp.weixin.qq.com/s/DhHT_ipUXH3b1Dwfvvt8rg)，方法是，核查该用户名在各大社交网站上是否已被注册，但注册者是否是本人，本人是否用该注册名，无法核对，因此可能只适合核查外国名人。
-    - [Username Search](https://usersearch.org/)
+    - [Username Search](https://usersearch.com/)
     - [Spokeo](https://www.spokeo.com/)：需付费使用。
     - [Name Vine](https://namevine.com/)
     - [Name Checkr](https://www.namecheckr.com/)
